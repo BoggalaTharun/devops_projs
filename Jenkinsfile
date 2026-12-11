@@ -14,7 +14,7 @@ pipeline {
     environment {
         JAVA_HOME = '/usr/lib/jvm/java-21-amazon-corretto.x86_64'
         PATH = "${JAVA_HOME}/bin:${env.PATH}"
-        IMAGE_REPOSITORY = 'devopsvibezlab/pipeline-lab'
+        IMAGE_REPOSITORY = 'tharunboggala/pipeline-lab'
         AWS_DEFAULT_REGION = 'us-east-1'
         EKS_CLUSTER = 'project-eks'
     }
